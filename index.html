@@ -3,137 +3,274 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Resume - Senthil Kumar R</title>
+  <title>Senthil Kumar R - Software Architect</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 2rem;
+      font-family: 'Poppins', sans-serif;
+      background: #f0f4f8;
       color: #333;
+      line-height: 1.6;
     }
-    h1, h2, h3 {
-      color: #2a2a2a;
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
     }
-    hr {
-      border: none;
-      height: 1px;
-      background-color: #ccc;
-    }
-    .section {
+
+    .profile-header {
+      background: linear-gradient(135deg, #007acc, #0093e9);
+      color: #fff;
+      padding: 2.5rem 2rem;
+      border-radius: 14px;
+      text-align: center;
+      position: relative;
       margin-bottom: 2rem;
+    }
+
+    .profile-header img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-top: -100px;
+      background-color: white;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    }
+
+    .profile-header h1 {
+      font-size: 2.2rem;
+      margin-top: 1rem;
+    }
+
+    .profile-header .title {
+      font-size: 1.2rem;
+      font-weight: 500;
+      opacity: 0.9;
+    }
+
+    .contact {
+      margin-top: 1rem;
+      font-size: 0.95rem;
+    }
+
+    h2 {
+      color: #007acc;
+      font-size: 1.5rem;
+      margin-bottom: 0.7rem;
+      border-bottom: 2px solid #007acc;
+      padding-bottom: 5px;
+      margin-top: 2.5rem;
+    }
+
+    .section {
+      margin-top: 1.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #e8f4ff;
+      color: #007acc;
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.3rem 0.7rem;
+      margin: 0.2rem;
+      border-radius: 8px;
+    }
+
+    .card {
+      background: #f9fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    ul li {
+      margin-bottom: 0.4rem;
+    }
+
+    .section-title {
+      font-weight: 600;
+      margin-top: 1rem;
+    }
+
+    @media screen and (max-width: 768px) {
+      .profile-header img {
+        width: 120px;
+        height: 120px;
+      }
     }
   </style>
 </head>
 <body>
 
-  <h1>SENTHIL KUMAR R</h1>
-  <p><strong>Senior Engineer - Android (13.2 Years of Experience)</strong></p>
+  <div class="container">
+    <div class="profile-header">
+      <img src="your-photo.jpg" alt="Senthil Kumar R">
+      <h1>Senthil Kumar R</h1>
+      <div class="title">Senior Software Architect - Android</div>
+      <div class="contact">
+        📍 Coimbatore, India &nbsp;|&nbsp; 📧 skpetks@gmail.com &nbsp;|&nbsp; 📱 +91 9677888876
+      </div>
+    </div>
 
-  <div class="section">
-    <h2>Contact</h2>
-    <p>Coimbatore, INDIA<br>
-    +91 9677888876<br>
-    skpetks@gmail.com</p>
-  </div>
+    <div class="section">
+      <h2>🛠️ Skills</h2>
+      <p class="section-title">Languages & Platforms</p>
+      <div>
+        <span class="tag">Kotlin</span>
+        <span class="tag">Java</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">Stripe</span>
+        <span class="tag">IONIC</span>
+        <span class="tag">iOS</span>
+        <span class="tag">React</span>
+        <span class="tag">.NET Core</span>
+        <span class="tag">Web API</span>
+        <span class="tag">ASP.NET MVC</span>
+      </div>
 
-  <div class="section">
-    <h2>Skills</h2>
-    <p><strong>Languages & Tools:</strong> Kotlin, Java, SQLite, Stripe Payment, IONIC, iOS, JSON, React, .NET Core, Web API, ASP.NET, MVC, DevExpress, MySQL, MSSQL, CI/CD Pipeline</p>
-    <p><strong>Libraries & Frameworks:</strong> jQuery, React, Node.js, TypeScript</p>
-    <p><strong>Development Software:</strong> IntelliJ, Bitbucket, Git</p>
-    <p><strong>Languages:</strong> Tamil (Native), Telugu, English</p>
-  </div>
+      <p class="section-title">Tools & Frameworks</p>
+      <div>
+        <span class="tag">TypeScript</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">jQuery</span>
+        <span class="tag">Git</span>
+        <span class="tag">Bitbucket</span>
+        <span class="tag">CI/CD</span>
+      </div>
 
-  <div class="section">
-    <h2>Education</h2>
-    <p><strong>VLB Janakiammal College</strong><br>
-    Master of Science in Software Systems<br>
-    Coimbatore, India (2007 - 2012)</p>
-  </div>
+      <p class="section-title">Languages</p>
+      <div>
+        <span class="tag">Tamil (Native)</span>
+        <span class="tag">Telugu</span>
+        <span class="tag">English</span>
+      </div>
+    </div>
 
-  <div class="section">
-    <h2>Work Experience</h2>
-    <h3>Mobile Programming LLC, Bangalore, India</h3>
-    <p><strong>Senior Software Engineer</strong><br>
-    03/2022 – 07/2025</p>
-    <ul>
-      <li>Collaborated on R&D, development, and deployment; achieved 4% to 12% revenue growth.</li>
-      <li>Improved time-to-market for features by reducing it from 27% to 40%.</li>
-    </ul>
+    <div class="section">
+      <h2>🎓 Education</h2>
+      <div class="card">
+        <p><strong>VLB Janakiammal College</strong><br>
+        Master of Science in Software Systems<br>
+        Coimbatore, India (2007 – 2012)</p>
+      </div>
+    </div>
 
-    <h3>Ubrand App INC, Canada (Remote)</h3>
-    <p><strong>Senior Android Engineer</strong><br>
-    10/2019 – 02/2022</p>
-    <ul>
-      <li>Improved UI image processing UX by 20%–50% and reduced design time by 25%.</li>
-      <li>Maintained and operated 10 mobile apps.</li>
-    </ul>
+    <div class="section">
+      <h2>💼 Work Experience</h2>
 
-    <h3>Lerna Pvt Ltd, Singapore (Remote)</h3>
-    <p><strong>Software Programmer</strong><br>
-    11/2018 – 09/2019</p>
-    <ul>
-      <li>Managed team of 5 to complete 10 apps.</li>
-      <li>Reduced return rates by 50% with a 75% operational model.</li>
-    </ul>
+      <div class="card">
+        <h3>Mobile Programming LLC, Bangalore</h3>
+        <p><strong>Senior Software Engineer</strong> | Mar 2022 – Jul 2025</p>
+        <ul>
+          <li>Improved revenue by 8% through R&D and production rollouts.</li>
+          <li>Reduced feature time-to-market from 27% to 40%.</li>
+        </ul>
+      </div>
 
-    <h3>Rufu Tech Pvt Ltd (Rfid4u), Coimbatore</h3>
-    <p><strong>Senior Engineer</strong><br>
-    09/2014 – 06/2016</p>
+      <div class="card">
+        <h3>Ubrand App INC, Canada (Remote)</h3>
+        <p><strong>Senior Android Engineer</strong> | Oct 2019 – Feb 2022</p>
+        <ul>
+          <li>Enhanced UX with image processing improvements (20–50% gains).</li>
+          <li>Managed 10 live apps with CI/CD pipelines and release automation.</li>
+        </ul>
+      </div>
 
-    <h3>Droidhash Technologies, Coimbatore</h3>
-    <p><strong>Mobile Developer</strong><br>
-    10/2012 – 06/2014</p>
-  </div>
+      <div class="card">
+        <h3>Lerna Pvt Ltd, Singapore (Remote)</h3>
+        <p><strong>Software Programmer</strong> | Nov 2018 – Sep 2019</p>
+        <ul>
+          <li>Delivered 10 apps with a 5-member team, achieving 75% operational coverage.</li>
+        </ul>
+      </div>
 
-  <div class="section">
-    <h2>Project Highlights</h2>
+      <div class="card">
+        <h3>Rufu Tech Pvt Ltd</h3>
+        <p><strong>Senior Engineer</strong> | Sep 2014 – Jun 2016</p>
+        <h3>Droidhash Technologies</h3>
+        <p><strong>Mobile Developer</strong> | Oct 2012 – Jun 2014</p>
+      </div>
+    </div>
 
-    <h3>Incyte Clinical & Commercial</h3>
-    <p><strong>Tech:</strong> Kotlin, Java | <strong>Team Size:</strong> 15</p>
-    <ul>
-      <li>Used ML Kit with OpenCV to detect face points and remove backgrounds on mobile.</li>
-    </ul>
+    <div class="section">
+      <h2>🚀 Projects</h2>
 
-    <h3>Vitiligo Analysis</h3>
-    <p><strong>Tech:</strong> Kotlin, Java | <strong>Team Size:</strong> 15</p>
-    <ul>
-      <li>Developed app for patients and clinical research; supported trials and data capture.</li>
-    </ul>
+      <div class="card">
+        <h3>Incyte Clinical & Commercial</h3>
+        <ul>
+          <li>ML Kit + OpenCV integration for mobile face detection and background cleanup.</li>
+        </ul>
+      </div>
 
-    <h3>Launch Monitor App</h3>
-    <p><strong>Tech:</strong> Native App | <strong>Team Size:</strong> 6</p>
-    <ul>
-      <li>Implemented shot monitoring for golf: Ball Speed, Club Speed, Launch Angle, etc.</li>
-    </ul>
+      <div class="card">
+        <h3>Vitiligo Analysis App</h3>
+        <ul>
+          <li>Smartphone app for research/clinical trial participants in dermatology.</li>
+        </ul>
+      </div>
 
-    <h3>MailTrek (SingPost)</h3>
-    <p><strong>Team Size:</strong> 10</p>
-    <ul>
-      <li>Courier service app integrated with NFC, RFID, GPS, and QR code for delivery ops.</li>
-    </ul>
+      <div class="card">
+        <h3>Launch Monitor App</h3>
+        <ul>
+          <li>Golf metrics calculator for real-time feedback: ball speed, spin rate, etc.</li>
+        </ul>
+      </div>
 
-    <h3>POS - Marrito Share</h3>
-    <p><strong>Tech:</strong> iOS, Android, SQLite, Ionic, TypeORM | <strong>Team Size:</strong> 12</p>
-    <ul>
-      <li>Built POS and wallet system with real-time sync, dashboard, and touch-based UX.</li>
-    </ul>
+      <div class="card">
+        <h3>MailTrek (SingPost)</h3>
+        <ul>
+          <li>Integrated GPS, RFID, NFC and QR for logistics & parcel tracking.</li>
+        </ul>
+      </div>
 
-    <h3>DiyasMantras (Web App)</h3>
-    <p><strong>Tech:</strong> ASP.NET</p>
-    <ul>
-      <li>Improved e-commerce image load time by 8.5% using optimization techniques.</li>
-    </ul>
+      <div class="card">
+        <h3>POS – Marrito Share</h3>
+        <ul>
+          <li>Wallet-enabled POS system with dashboard & live sync for Android/iOS.</li>
+        </ul>
+      </div>
 
-    <h3>Asset Tracking – Johnson & Johnson</h3>
-    <ul>
-      <li>RFID-based tracking system with TSL 1153 and BLE – 98% accuracy achieved.</li>
-    </ul>
+      <div class="card">
+        <h3>DiyasMantras</h3>
+        <ul>
+          <li>Web app optimized for UK e-commerce with image load improvements (8.5%).</li>
+        </ul>
+      </div>
 
-    <h3>Foxtrac & Mobile POS (Clipstor)</h3>
-    <ul>
-      <li>Developed full system for mobile POS solutions.</li>
-    </ul>
+      <div class="card">
+        <h3>Johnson & Johnson – Asset Tracking</h3>
+        <ul>
+          <li>RFID + BLE solution with 98% accuracy using TSL scanners and mobile devices.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Foxtrac & Mobile POS</h3>
+        <ul>
+          <li>Built retail-grade mobile point-of-sale and inventory solution with analytics.</li>
+        </ul>
+      </div>
+    </div>
   </div>
 
 </body>
